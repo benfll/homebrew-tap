@@ -1,6 +1,6 @@
 cask "password-safe" do
-  version "1.26.1"
-  sha256 "57bb99715d2205bee1f29bdb4aa20d786e6e6ff85e71db40c6fa1807df4a28e0"
+  version "1.27.0"
+  sha256 "a60028b7a46ab5ff1e8241b2ae0fbf2d6cf88aaf264b14dc53ad09184d371ebb"
 
   url "https://downloads.sourceforge.net/passwordsafe/PasswordSafe-macOS-#{version}-universal.dmg"
   name "pwsafe"
